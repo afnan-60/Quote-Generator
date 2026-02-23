@@ -1,0 +1,144 @@
+body {
+}
+.first {
+    display: flex;
+    flex-direction: row;
+    height: 4rem;
+    background-color: whitesmoke;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+img {
+    width: 5rem;
+    height: 4rem;
+    margin-left: 3rem;
+}
+h1 {
+    font-size: 1.5rem;
+    color: grey;
+}
+p {
+    color: grey;
+}
+#git {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color:grey;
+    margin-left: 7rem;
+}
+#date {
+    color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 7rem;
+}
+#github {
+    color: grey;
+    margin-left: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 7rem;
+}
+#inin {
+    color: darkorange;
+}
+#author {
+    height: 2.5rem;
+    width: 9rem;
+    border: none;
+    outline: none;
+    background-color: darkorange;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-left: 5rem;
+    margin-top: 0.7rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#author:hover {
+    background-color: grey;
+}
+.second {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.one {
+    height: 13rem;
+    width: 25rem;
+    border-radius: 20px;
+    background-color: whitesmoke;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    margin-top: 4rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.two {
+    height: 13rem;
+    width: 25rem;
+    border-radius: 20px;
+    background-color: whitesmoke;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    margin-top: 4rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.bother {
+    gap: 20px;
+}
+#btn {
+    height: 2.5rem;
+    width: 6rem;
+    background-color: darkorange;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    color: whitesmoke;
+    cursor: pointer;
+}
+#btn:hover {
+    background-color: grey;
+}
+#id {
+    font-size: 1.3rem;
+}
+#userinput {
+    border: none;
+    outline: none;
+    width: 15rem;
+    height: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0px 0px 5px black;
+    padding-left: 2rem;
+}
+#btn2 {
+    height: 2.5rem;
+    width: 6rem;
+    background-color: darkorange;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    color: whitesmoke;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+#btn2:hover {
+    background-color: grey;
+}
+#result {
+    color:darkorange;
+}
+#results {
+    padding-left: 0.5rem;
+}
